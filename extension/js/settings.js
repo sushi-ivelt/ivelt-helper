@@ -15,6 +15,7 @@ const preferencesOptions = [
 	'copyAttachments',
 	'stickyPostButtons',
 	'titleOpensUnread',
+	'followedTopicsEnabled',
 	'doubleClickLike',
 	'ShowMultiNotifs',
 	'upDownArrowKeys',

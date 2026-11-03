@@ -49,6 +49,15 @@
         "*://*.yiddishworld.com/*",
         "*://*.198.153.76.147/*"
       ],
+      "css": ["css/followedTopics.css"],
+      "js": ["js/followedTopicsStore.js", "js/followedTopicRows.js", "js/followedTopics.js"]
+    },
+    {
+      "matches": [
+        "*://*.ivelt.com/*",
+        "*://*.yiddishworld.com/*",
+        "*://*.198.153.76.147/*"
+      ],
       "css": ["css/whatsNew.css"],
       "js": ["js/whatsNew.data.js", "js/whatsNew.js"]
     },

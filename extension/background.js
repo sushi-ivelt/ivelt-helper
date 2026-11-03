@@ -19,6 +19,8 @@ const defualtPreferences = {
   forceUpdateTopicMapCache: false,
   stickyPostButtons: false,
   titleOpensUnread: true,
+  followedTopicsEnabled: true,
+  followedTopicsOnly: false,
   doubleClickLike: false,
   ShowMultiNotifs: true,
   upDownArrowKeys: true,

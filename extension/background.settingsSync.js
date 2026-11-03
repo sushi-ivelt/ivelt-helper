@@ -30,6 +30,7 @@ const SYNCED_SETTINGS = [
   'cachedTopicMappingExpire',
   'stickyPostButtons',
   'titleOpensUnread',
+  'followedTopicsEnabled',
   'doubleClickLike',
   'ShowMultiNotifs',
   'upDownArrowKeys',

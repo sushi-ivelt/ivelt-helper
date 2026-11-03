@@ -1,0 +1,74 @@
+.ivh-followed-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+    margin: 12px 0;
+    padding: 10px 12px;
+    border: 1px solid var(--t-border, #ccc);
+    border-radius: 5px;
+    background: var(--t-row2, #f5f7fa);
+    color: var(--t-text, #444);
+    font-size: 13px;
+}
+.ivh-followed-toolbar label { cursor: pointer; }
+.ivh-followed-open {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--t-link, #105289);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.ivh-followed-open:hover { text-decoration: underline; }
+.ivh-followed-open:focus-visible { outline: 2px solid var(--t-link, #105289); outline-offset: 2px; }
+#ivh-followed-nav .ivh-followed-open {
+    padding: 0 4px;
+    font-weight: normal;
+    line-height: inherit;
+    vertical-align: baseline;
+}
+#ivh-followed-nav [role="status"]:not(:empty) {
+    display: block;
+    max-width: 240px;
+    white-space: normal;
+}
+.ivh-followed-note { flex-basis: 100%; }
+.ivh-followed-note[hidden] { display: none; }
+button.ivh-follow-topic {
+    display: inline-block;
+    margin-inline-start: 7px;
+    padding: 2px 5px;
+    border: 1px solid var(--t-border, #ccc);
+    border-radius: 4px;
+    background: var(--t-surface, #fff);
+    color: var(--t-link, #105289);
+    font: inherit;
+    font-size: 18px;
+    line-height: 1.2;
+    cursor: pointer;
+    vertical-align: middle;
+}
+button.ivh-follow-topic-heading { font-size: 13px; }
+button.ivh-follow-topic[aria-pressed="true"] { background: var(--t-row2, #e7f0f7); }
+button.ivh-follow-topic:focus-visible { outline: 2px solid var(--t-link, #105289); outline-offset: 2px; }
+button.ivh-follow-topic:disabled { opacity: 0.6; cursor: wait; }
+.ivh-unfollowed-topic { display: none !important; }
+.ivh-followed-background { display: none !important; }
+#ivh-followed-topics .ivh-followed-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+#ivh-followed-topics .ivh-followed-actions label { display: flex; align-items: center; gap: 8px; }
+#ivh-followed-topics input[type="search"] { width: min(240px, 45vw); }
+#ivh-followed-topics [hidden] { display: none !important; }
+#ivh-followed-topics .ivh-followed-status:empty { display: none; }
+#ivh-followed-topics .ivh-followed-load-status:empty { display: none; }
+#ivh-followed-topics .ivh-topic-details-pending { color: var(--t-muted, #777); }
+#ivh-followed-topics dl.ivh-topic-state-unknown { background-image: none !important; }
+@media print {
+    #ivh-followed-nav, .ivh-followed-toolbar, .ivh-follow-topic, .ivh-followed-actions { display: none !important; }
+}

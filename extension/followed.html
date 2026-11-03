@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="yi" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מיינע אשכולות | iVelt Helper</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/followedPage.css">
+  <script src="js/themes.data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/followedTopicsStore.js"></script>
+  <script src="js/followedPage.js" defer></script>
+</head>
+<body>
+  <main class="followed-page">
+    <h1>מיינע אשכולות</h1>
+    <p>אייער פערזענליכע ליסטע. דריקט אויפן ☆ נעבן אן אשכול אויף אייוועלט עס צוצולייגן.</p>
+    <p class="followed-help">די ליסטע בלייבט אין דעם בראוזער אויף דעם קאמפיוטער. זי שיקט נישט קיין נאטיפיקאציעס.</p>
+    <p><label><input id="followedTopicsEnabled" type="checkbox"> ווייז די ליסטע קנעפלעך און דעם פילטער אויף אייוועלט</label></p>
+    <form id="addTopic" class="followed-add">
+      <label for="topicUrl">לינק צום אשכול</label>
+      <input id="topicUrl" type="url" dir="ltr" required placeholder="https://www.ivelt.com/forum/viewtopic.php?t=123">
+      <label for="topicName">נאמען (אויב מען וויל)</label>
+      <input id="topicName" type="text" dir="auto" maxlength="500">
+      <button type="submit">לייג צו מיין ליסטע</button>
+    </form>
+    <p id="followedStatus" role="status" aria-live="polite"></p>
+    <label for="searchTopics">זוך אין מיין ליסטע</label>
+    <input id="searchTopics" type="search" dir="auto">
+    <p id="topicCount" role="status"></p>
+    <p id="emptyTopics" hidden></p>
+    <ul id="followedList"></ul>
+    <p><a href="https://www.ivelt.com/forum/search.php?search_id=active_topics">אקטיווע אשכולות</a> · <a href="settings.html">עקסטענשען אנשטעלונגען</a></p>
+  </main>
+</body>
+</html>

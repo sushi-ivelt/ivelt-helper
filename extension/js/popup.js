@@ -66,6 +66,10 @@ function open_active_topics() {
     openForumLink('https://www.ivelt.com/forum/search.php?search_id=active_topics');
 }
 
+function open_followed_topics() {
+    openForumLink('https://www.ivelt.com/forum/#ivh-followed-topics');
+}
+
 function quick_sign_in() {
     chrome.tabs.create({url: 'https://www.ivelt.com/forum/ucp.php?mode=login', active: true});
     chrome.storage.local.set({'logged_in': '0'});
@@ -134,6 +138,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
 document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('open_active_topics').addEventListener('click', open_active_topics);
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('open_followed_topics').addEventListener('click', open_followed_topics);
 });
 
 document.addEventListener('DOMContentLoaded', function () {
